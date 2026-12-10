@@ -1,5 +1,8 @@
 # OZO AD Lab Implement Customization Prerequisites
 
+> [!WARNING]
+> **Deprecated.** This script is being replaced by [OZO-Lab-Implement-Prerequisites](https://github.com/onezeroone-dev/OZO-Lab-Implement-Prerequisites), which will cover both the customization and the installation prerequisites; see that repository for its status. `ozo-ad-lab-implement-customization-prerequisites` 1.1.0 stays on the PowerShell Gallery as it is, but it won't be updated, and this repository is archived.
+
 ## Description
 An interactive script automates [part](https://onezeroone.dev/active-directory-lab-part-ii-customization-prerequisites/) of a One Zero One [series](https://onezeroone.dev/active-directory-lab-part-i-introduction/) illustrating how to automate the process of deploying an AD Lab. It implements the customization prerequisites of the One Zero One AD Lab.
 
